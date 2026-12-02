@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "Sistem Informasi Daftar Hadir Guru",
+  "short_name": "Hadir Guru",
+  "description": "Aplikasi Daftar Hadir Guru Digital MIS Al-Awwaliyah Karyamukti berbasis waktu server WITA.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0F2647",
+  "background_color": "#F8FAFC",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

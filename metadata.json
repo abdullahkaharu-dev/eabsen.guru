@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Informasi Daftar Hadir Guru — MIS Al-Awwaliyah Karyamukti",
+  "description": "Aplikasi daftar hadir guru digital berbasis waktu server WITA, manajemen jadwal madrasah, pengajuan izin, serta laporan PDF dan Excel untuk MIS Al-Awwaliyah Karyamukti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
