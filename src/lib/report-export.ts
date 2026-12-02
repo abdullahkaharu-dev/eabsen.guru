@@ -3,7 +3,7 @@ import autoTable from 'jspdf-autotable';
 import * as XLSX from 'xlsx';
 import type { ReportDataResponse } from '../types/app';
 
-const DEFAULT_LOGO_PATH = '/src/assets/images/madrasah_emblem_crest_1796231697763.jpg';
+const DEFAULT_LOGO_PATH = '/assets/aistudio/LOGO_MADRASAH_0db36c0e.jpeg';
 
 async function loadImageAsDataUrl(src: string): Promise<string | null> {
   return new Promise((resolve) => {

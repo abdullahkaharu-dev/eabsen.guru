@@ -14,7 +14,7 @@ interface AuthScreenProps {
   onAuthenticated: (user: UserProfile) => void;
 }
 
-const DEFAULT_CREST = '/src/assets/images/madrasah_emblem_crest_1796231697763.jpg';
+const DEFAULT_CREST = '/assets/aistudio/LOGO_MADRASAH_0db36c0e.jpeg';
 const CAMPUS_HERO = '/src/assets/images/madrasah_campus_hero_1796231699467.jpg';
 
 export const AuthScreen: React.FC<AuthScreenProps> = ({

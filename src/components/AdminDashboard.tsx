@@ -39,7 +39,7 @@ type AdminSection =
   | 'reports'
   | 'settings';
 
-const DEFAULT_CREST = '/src/assets/images/madrasah_emblem_crest_1796231697763.jpg';
+const DEFAULT_CREST = '/assets/aistudio/LOGO_MADRASAH_0db36c0e.jpeg';
 
 export const AdminDashboard: React.FC<AdminDashboardProps> = ({
   user,
